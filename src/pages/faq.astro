@@ -62,7 +62,7 @@ import Layout from "../layouts/Layout.astro";
         </h3>
         <p class="mt-2">
           Music and activity services connect via their official OAuth flow:
-          Last.fm, Trakt, Swarm (Foursquare), Strava, and Adobe Lightroom.
+          Last.fm, Trakt, Swarm (Foursquare), and Strava.
           With your permission, Nostaliga also reads Apple Music, Photos,
           HealthKit, and Calendar on-device — and your full Apple Music
           listening history can be imported from
@@ -77,7 +77,7 @@ import Layout from "../layouts/Layout.astro";
 
       <div>
         <h3 class="text-lg text-[color:var(--color-ink)]">
-          How do I connect Last.fm / Trakt / Swarm / Strava / Lightroom?
+          How do I connect Last.fm / Trakt / Swarm / Strava?
         </h3>
         <p class="mt-2">
           Open Settings → Integrations, tap the service, and follow the OAuth
@@ -176,9 +176,15 @@ import Layout from "../layouts/Layout.astro";
         <p class="mt-2">
           There is no single reset button. In Settings → Integrations, use
           <em>Delete Imported History</em> where available and
-          <em>Disconnect</em> to remove the service's credentials. Available
-          controls vary by source. Disconnect services before deleting the app:
-          deleting it removes the local database and caches, but Keychain
+          <em>Disconnect</em> to remove the service's saved credentials.
+          Available controls vary by source.
+        </p>
+        <p class="mt-2">
+          On iPhone and iPad, <em>Delete App</em> removes Nostaliga's local
+          timeline and caches. <em>Offload App</em> keeps its local data.
+          Neither removes originals from Photos or from connected services.
+          To remove saved sign-in credentials too, disconnect your services in
+          Settings → Integrations before deleting the app. Keychain
           credentials can survive app deletion.
         </p>
       </div>
