@@ -35,8 +35,9 @@ import Layout from "../layouts/Layout.astro";
           Is there an account or login for Nostaliga?
         </h3>
         <p class="mt-2">
-          No. Nostaliga has no account and no server of its own. You connect the
-          services you want, and everything is stored on your device.
+          No. You can use Nostaliga without creating an account. Connect the
+          services you want to use. Your timeline and imported history are
+          stored on your device.
         </p>
       </div>
 
@@ -61,7 +62,7 @@ import Layout from "../layouts/Layout.astro";
         </h3>
         <p class="mt-2">
           Music and activity services connect via their official OAuth flow:
-          Last.fm, Trakt, Swarm (Foursquare), Strava, and Adobe Lightroom.
+          Last.fm, Trakt, Swarm (Foursquare), and Strava.
           With your permission, Nostaliga also reads Apple Music, Photos,
           HealthKit, and Calendar on-device — and your full Apple Music
           listening history can be imported from
@@ -76,7 +77,7 @@ import Layout from "../layouts/Layout.astro";
 
       <div>
         <h3 class="text-lg text-[color:var(--color-ink)]">
-          How do I connect Last.fm / Trakt / Swarm / Strava / Lightroom?
+          How do I connect Last.fm / Trakt / Swarm / Strava?
         </h3>
         <p class="mt-2">
           Open Settings → Integrations, tap the service, and follow the OAuth
@@ -160,13 +161,11 @@ import Layout from "../layouts/Layout.astro";
           Does my data leave the device?
         </h3>
         <p class="mt-2">
-          Only when you explicitly ask Nostaliga to fetch history from a
-          third-party service you connected — those requests go directly from
-          your device to that service. Matching, correlation, and rendering all
-          happen locally. Connecting Strava, Trakt, or Swarm also
-          relays a short-lived OAuth code through a stateless token-swap endpoint
-          so app secrets never ship in the app. See the
-          <a href="/privacy">Privacy Policy</a> for the full breakdown.
+          Your timeline and imported history stay on your device, and photos
+          from your device's library are not uploaded. The app makes network
+          requests to connected services. Some sign-ins, token refreshes, and
+          movie or TV artwork lookups go through Nostaliga's servers. See the
+          <a href="/privacy">Privacy Policy</a> for details.
         </p>
       </div>
 
@@ -175,12 +174,18 @@ import Layout from "../layouts/Layout.astro";
           How do I remove a service's data, or reset the app?
         </h3>
         <p class="mt-2">
-          Data is stored per integration, so there's no single reset button. In
-          Settings → Integrations, open a connected service and use
-          <em>Delete Imported History</em> to clear its local data and
-          <em>Disconnect</em> to remove its access token. To clear everything, do
-          that for each service, then delete the app — which removes the
-          on-device database and caches.
+          There is no single reset button. In Settings → Integrations, use
+          <em>Delete Imported History</em> where available and
+          <em>Disconnect</em> to remove the service's saved credentials.
+          Available controls vary by source.
+        </p>
+        <p class="mt-2">
+          On iPhone and iPad, <em>Delete App</em> removes Nostaliga's local
+          timeline and caches. <em>Offload App</em> keeps its local data.
+          Neither removes originals from Photos or from connected services.
+          To remove saved sign-in credentials too, disconnect your services in
+          Settings → Integrations before deleting the app. Keychain
+          credentials can survive app deletion.
         </p>
       </div>
 
@@ -189,10 +194,8 @@ import Layout from "../layouts/Layout.astro";
           I want to delete my Nostaliga account.
         </h3>
         <p class="mt-2">
-          There is no Nostaliga account to delete — Nostaliga has no server and
-          stores nothing about you. To remove local data, disconnect each
-          connected service and delete its imported history under
-          Settings → Integrations, then uninstall the app. To cut off
+          There is no Nostaliga account to delete. To remove local data, follow
+          the reset steps above. To cut off
           Nostaliga's access to a third-party service from that service's side,
           visit the connected-apps settings on their site (Last.fm Applications, Strava
           My Apps, etc.) and revoke Nostaliga.
