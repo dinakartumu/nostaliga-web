@@ -201,7 +201,8 @@ const life = [
         <p class="mt-5 text-sm leading-relaxed text-[color:var(--color-ink-dim)]">
           You connect your accounts once — listening, plus Photos, Strava, Swarm,
           Trakt and your Twitter, Instagram and Facebook archives — and every bit
-          of that matching happens on your phone. Nothing is uploaded.
+          of that matching happens on your phone. Photos from your library are
+          not uploaded.
         </p>
       </div>
     </div>
@@ -320,19 +321,22 @@ const life = [
         Private by design.
       </h2>
       <p class="mt-5 max-w-2xl text-lg text-[color:var(--color-ink-dim)]">
-        Your whole life is on this timeline — so none of it leaves your phone.
+        Your timeline and imported history stay on your device. Some sign-ins,
+        token refreshes, and movie or TV artwork requests use our servers.
+        See the <a href="/privacy" class="underline">Privacy Policy</a> for details.
       </p>
       <div class="mt-12 grid gap-6 sm:grid-cols-2">
         <div class="rounded-2xl border border-white/5 bg-[color:var(--color-bg-soft)] p-6">
           <h3 class="text-lg text-[color:var(--color-ink)]">On-device matching</h3>
           <p class="mt-2 text-[color:var(--color-ink-dim)]">
-            Photos, music and health data are correlated locally — never uploaded.
+            Photos, music, and health data are matched on your device. Photos
+            from your device's library are not uploaded.
           </p>
         </div>
         <div class="rounded-2xl border border-white/5 bg-[color:var(--color-bg-soft)] p-6">
-          <h3 class="text-lg text-[color:var(--color-ink)]">Keychain-only tokens</h3>
+          <h3 class="text-lg text-[color:var(--color-ink)]">Credentials stored in Keychain</h3>
           <p class="mt-2 text-[color:var(--color-ink-dim)]">
-            Every third-party OAuth token stays in the iOS Keychain on your device.
+            Credentials for connected services are stored in your device's Keychain.
           </p>
         </div>
         <div class="rounded-2xl border border-white/5 bg-[color:var(--color-bg-soft)] p-6">
@@ -344,7 +348,8 @@ const life = [
         <div class="rounded-2xl border border-white/5 bg-[color:var(--color-bg-soft)] p-6">
           <h3 class="text-lg text-[color:var(--color-ink)]">You're in control</h3>
           <p class="mt-2 text-[color:var(--color-ink-dim)]">
-            Disconnect any service or delete its imported history anytime.
+            Manage each service separately in Settings → Integrations. Available
+            history controls vary by source.
           </p>
         </div>
       </div>
