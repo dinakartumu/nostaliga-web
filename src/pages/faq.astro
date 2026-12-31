@@ -53,6 +53,35 @@ import Layout from "../layouts/Layout.astro";
     </div>
 
     <h2 class="mt-16 text-2xl" style="font-family: var(--font-display);">
+      Song notes
+    </h2>
+    <div class="mt-6 space-y-8 text-[color:var(--color-ink-dim)]">
+      <div>
+        <h3 class="text-lg text-[color:var(--color-ink)]">
+          How do I add a note to a song?
+        </h3>
+        <p class="mt-2">
+          Open a song and tap <em>Add a Note</em>. Write down what the song
+          means to you, format your note, and choose a paper colour. The note
+          sits at the top of that song's timeline.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg text-[color:var(--color-ink)]">
+          Do my song notes sync across devices?
+        </h3>
+        <p class="mt-2">
+          Yes. Notes are saved on your device and work without iCloud. When
+          iCloud sync is available, song notes sync privately between your
+          iPhone and iPad signed in to the same Apple Account. Your imported
+          history, timeline and photo library do not sync through this feature.
+          Open Settings → iCloud Sync to check the status of your notes.
+        </p>
+      </div>
+    </div>
+
+    <h2 class="mt-16 text-2xl" style="font-family: var(--font-display);">
       Connecting your data
     </h2>
     <div class="mt-6 space-y-8 text-[color:var(--color-ink-dim)]">
@@ -162,8 +191,9 @@ import Layout from "../layouts/Layout.astro";
         </h3>
         <p class="mt-2">
           Your timeline and imported history stay on your device, and photos
-          from your device's library are not uploaded. The app makes network
-          requests to connected services. Some sign-ins, token refreshes, and
+          from your device's library are not uploaded. Song notes can sync
+          through your own private iCloud storage, not Nostaliga's servers.
+          The app makes network requests to connected services. Some sign-ins, token refreshes, and
           movie or TV artwork lookups go through Nostaliga's servers. See the
           <a href="/privacy">Privacy Policy</a> for details.
         </p>
@@ -186,6 +216,13 @@ import Layout from "../layouts/Layout.astro";
           To remove saved sign-in credentials too, disconnect your services in
           Settings → Integrations before deleting the app. Keychain
           credentials can survive app deletion.
+        </p>
+        <p class="mt-2">
+          Deleting the app is not a way to remove synced notes from iCloud.
+          To remove a song note, open that song and choose <em>Delete Note</em>.
+          When iCloud sync is available, the deletion is sent to your other
+          devices. Check Settings → iCloud Sync before deleting the app
+          if you want the change to sync.
         </p>
       </div>
 

@@ -23,6 +23,10 @@ const features = [
     body: "Connect Apple Music or Last.fm — or import your Spotify history — and every track you've played is placed back on the day you played it — with album art, artist, and how long you spent listening.",
   },
   {
+    title: "Notes on your songs",
+    body: "Write down where you were, who you were with, or why a song matters. Pick a paper colour and the note sits at the top of that song's timeline. Notes work locally and sync privately through iCloud between your iPhone and iPad.",
+  },
+  {
     title: "Photos matched on the device",
     body: "Nostaliga lines up your photo library with the music and moments around it. The matching runs locally; no photo is ever uploaded.",
   },
@@ -110,7 +114,9 @@ const shots = [
       open any day and see the photos you took, the workouts you did, and the
       places you went, alongside the exact songs that were playing. No Nostaliga
       account is required. Your timeline and imported history stay on your
-      device, and photos from your device's library are not uploaded.
+      device, and photos from your device's library are not uploaded. Write
+      notes on your songs to remember why they matter, synced privately
+      through your own iCloud account.
     </blockquote>
 
     <!-- The angle -->
@@ -118,8 +124,10 @@ const shots = [
       What makes it different
     </h2>
     <p class="mt-6 max-w-2xl text-[color:var(--color-ink-dim)]">
-      Nostaliga builds your timeline on your device. Some sign-ins, token
-      refreshes, and movie or TV artwork requests use Nostaliga's servers.
+      Nostaliga builds your timeline on your device. Song notes can sync
+      through your own private iCloud storage, not Nostaliga's servers.
+      Some sign-ins, token refreshes, and movie or TV artwork requests use
+      Nostaliga's servers.
       See the <a href="/privacy" class="underline">Privacy Policy</a> for details.
     </p>
     <ul class="mt-6 space-y-3 text-[color:var(--color-ink-dim)]">
@@ -143,7 +151,8 @@ const shots = [
         <strong class="text-[color:var(--color-ink)]">You're in control.</strong>
         Connected-service credentials are stored in your device's Keychain.
         On iPhone and iPad, <em>Delete App</em> removes the local timeline and
-        caches. <em>Offload App</em> keeps local data. To remove saved sign-in
+        caches. <em>Offload App</em> keeps local data. Deleting the app alone
+        does not remove song notes from iCloud. To remove saved sign-in
         credentials too, disconnect services in Settings → Integrations before
         deleting the app. See the <a href="/faq" class="underline">FAQ</a> for
         options to remove imported history without deleting the app.
