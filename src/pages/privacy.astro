@@ -1,7 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
-const lastUpdated = "October 11, 2026";
+const lastUpdated = "December 31, 2026";
 ---
 
 <Layout
@@ -30,6 +30,10 @@ const lastUpdated = "October 11, 2026";
         There is no Nostaliga account to create. Your memory timeline and
         imported history are stored and assembled on your device, not in a
         Nostaliga server database. Photos from your device's library are not uploaded.
+      </li>
+      <li>
+        Song notes are stored locally and can sync via your own private iCloud
+        storage. They are not sent to Nostaliga's servers.
       </li>
       <li>
         Connected services receive requests for the history you choose to
@@ -182,6 +186,25 @@ const lastUpdated = "October 11, 2026";
       </li>
     </ul>
 
+    <h2 class="mt-12 text-2xl">Song notes and iCloud sync</h2>
+    <p class="mt-4 text-[color:var(--color-ink-dim)]">
+      Song notes, including their formatting and paper colour, are saved in
+      Nostaliga's local database. They work even when you are not signed in
+      to iCloud. When iCloud sync is available, Nostaliga uses Apple's CloudKit
+      private database to sync your notes between devices signed in to the
+      same Apple Account. The records include the note, its associated song
+      title and artist, identifiers, formatting, colour and timestamps. Your
+      song notes are not sent to Nostaliga's servers. Your imported history,
+      timeline and Photos library are not synced through this feature.
+    </p>
+    <p class="mt-4 text-[color:var(--color-ink-dim)]">
+      Note content and song identification fields use CloudKit encrypted
+      fields. Apple handles iCloud storage and encryption, subject to your
+      iCloud settings and <a href="https://www.apple.com/legal/privacy/"
+        >Apple's privacy policy</a>. Sync pauses if a different iCloud account
+      is detected until you choose to sync with that account.
+    </p>
+
     <h2 class="mt-12 text-2xl">Third-party services you can connect</h2>
     <p class="mt-4 text-[color:var(--color-ink-dim)]">
       The services below provide history or media that you choose to connect
@@ -318,13 +341,22 @@ const lastUpdated = "October 11, 2026";
         by source; the app's confirmation explains what will be removed.
       </li>
       <li>
-        <strong class="text-[color:var(--color-ink)]">Remove all data</strong> —
+        <strong class="text-[color:var(--color-ink)]">Remove local data</strong> —
         use the disconnect and imported-history deletion controls available
         for each source in Settings. There is no single erase-all control.
         Disconnect accounts before deleting the app to remove their Keychain
         credentials; deleting the app removes its local database and caches,
         but Keychain entries can survive app deletion. Copies in device
         backups are managed through your Apple backup settings.
+      </li>
+      <li>
+        <strong class="text-[color:var(--color-ink)]">Delete song notes</strong> —
+        use Delete Note in the app to remove an individual note. When iCloud
+        sync is available, Nostaliga syncs the deletion to your other devices
+        and retains a deletion marker in iCloud to resolve changes made
+        offline. Deleting the app alone does not remove the iCloud copy of
+        your notes. You can manage iCloud data separately in your Apple
+        Account's iCloud storage settings.
       </li>
       <li>
         <strong class="text-[color:var(--color-ink)]">Revoke server-side access</strong>
